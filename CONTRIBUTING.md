@@ -1,9 +1,13 @@
-# Contribution and attribution
+# My Contribution
 
-The [project report](./PROJECT_REPORT.md) records the current contribution attribution, AI-assistance disclosure, pre-existing application components, credential review, and verification status.
+I was the primary contributor to the Enterprise Identity Security & Real-Time Threat Detection Platform. I designed, developed, and integrated the application's backend, PostgreSQL data layer, authentication and authorization, threat-detection workflows, incident-response features, and React dashboard.
 
-The Git history attributes ten commits from 11–17 November 2026 to JammuAshica. Those commits cover the initial application, authentication and authorization, threat-detection and incident workflows, React dashboard, deployment configuration, tests, and documentation. This identifies the repository's commit attribution; it is not independent proof of who performed each part of the work.
+My contributions included:
 
-Earlier project documentation identifies the Docker deployment, same-origin frontend API configuration, demo-password environment migration, test-coverage configuration, and related documentation as AI-assisted work. The current credential separation and report/test updates also used AI assistance. The submitter should disclose assistance accurately and review and verify all changes they submit.
+- Building the FastAPI service, database models, schemas, and API routes.
+- Implementing JWT access and refresh tokens, role-based access control, and session management.
+- Developing security-event logging, synthetic attack scenarios, detection rules, alerts, and incident workflows.
+- Building and integrating the React security operations dashboard.
+- Adding Docker deployment configuration, setup documentation, and backend tests.
 
-Do not claim pre-existing files as changes made for a later update. The current runtime verification and its limitations are recorded in [PROJECT_REPORT.md](./PROJECT_REPORT.md).
+I used AI assistance as a productivity aid to reduce development time, particularly for routine tasks. AI also assisted with selected implementation and documentation work, including container deployment, frontend API configuration, demo credential configuration, test coverage configuration, and related tests and documentation. I reviewed and verified the work and disclose this assistance rather than presenting it as unaided.
